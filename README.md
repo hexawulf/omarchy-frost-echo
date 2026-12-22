@@ -96,6 +96,7 @@ This repository follows Omarchy 4.6 security rules. It keeps Lua and terminal co
 - `backgrounds/01-frost-echo.jpeg`: Full-resolution `2720x1530` artwork preserved without recompression.
 - `extras/ghostty/frost-echo`: Standalone drop-in Ghostty theme with `#D6E2EC` background, `#1B2A3B` text, `#2F5D8A` cursor, `#B3C7DA` selection, `#9BB3C9` split divider, and all 16 ANSI colors.
 - `extras/zoom-on-load/`: Reproducible FFmpeg generator (`render-zoom-intro.sh`), non-blocking Wayland player (`play-zoom-on-load.sh`), and opt-in Omarchy hook installer (`install-hook.sh`).
+- `extras/fastfetch/`: Custom snowman-robot pixel art (`logo.txt`), light steel-blue Fastfetch layout (`config.jsonc`), and Omarchy `theme-set.d` hook installer (`install-hook.sh`) that switches Fastfetch automatically when Frost Echo is active.
 - `preview.png` and `screenshots/`: Live desktop hero, Ghostty coding and ANSI view, tiled Hyprland layout with Omarchy menu, palette card, and looping WebP zoom preview.
 
 ## Installation
@@ -179,6 +180,26 @@ Or render directly into Omarchy's native `backgrounds/intros/` folder so `owe` p
 ```
 
 To remove the hook and cached video later, run `install-hook.sh --uninstall`.
+
+### 4. Optional snowman-robot Fastfetch theme
+
+Frost Echo ships a custom Fastfetch layout with true-color half-block pixel art of the kneeling robot, its snow companion, and the ringed gas giant.
+
+1. Preview the installer changes with a dry run:
+
+```bash
+~/.config/omarchy/themes/frost-echo/extras/fastfetch/install-hook.sh --dry-run
+```
+
+2. Install the Fastfetch theme and Omarchy `theme-set.d` hook:
+
+```bash
+~/.config/omarchy/themes/frost-echo/extras/fastfetch/install-hook.sh
+```
+
+The installer saves your existing `~/.config/fastfetch/config.jsonc` at `~/.config/fastfetch/default.jsonc`. When you switch to `frost-echo`, the hook points Fastfetch to the snowman-robot theme. When you switch to another theme, the hook restores `default.jsonc`.
+
+3. Run `fastfetch` to view it, or run `install-hook.sh --uninstall` to remove it later.
 
 ## Credits and license
 
