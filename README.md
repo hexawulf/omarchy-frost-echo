@@ -2,12 +2,13 @@
 
 # Frost Echo — 寒星雪偶
 
-A washed-out steel-blue light theme for [Omarchy Linux](https://omarchy.org/) 4.6 and [Ghostty](https://ghostty.org/), built for calm, low-glare daytime reading.
+A washed-out steel-blue light theme for [Omarchy Linux](https://omarchy.org/) 4.6. Includes a standalone [Ghostty](https://ghostty.org/) theme, a custom snowman-robot [Fastfetch](https://github.com/fastfetch-cli/fastfetch) theme, and an optional FFmpeg zoom intro.
 
 [![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-2F5D8A?style=flat-square&labelColor=C6D6E4)](https://omarchy.org/)
 [![Light Theme](https://img.shields.io/badge/Mode-Steel%20Blue%20Light-3E72A6?style=flat-square&labelColor=C6D6E4)](#color-palette)
 [![Winter Competition](https://img.shields.io/badge/Omarchy%20Marketplace-Winter%20Competition-587A9C?style=flat-square&labelColor=C6D6E4)](#credits-and-license)
 [![Ghostty Extra](https://img.shields.io/badge/Ghostty-Standalone%20Theme-226A7A?style=flat-square&labelColor=C6D6E4)](#2-standalone-ghostty-theme)
+[![Fastfetch Extra](https://img.shields.io/badge/Fastfetch-Snowman%20Robot%20Theme-3E7F69?style=flat-square&labelColor=C6D6E4)](#4-optional-snowman-robot-fastfetch-theme)
 [![FFmpeg Zoom Effect](https://img.shields.io/badge/Intro-FFmpeg%20Zoom-326B58?style=flat-square&labelColor=C6D6E4)](#3-optional-ffmpeg-zoom-in-effect-on-load)
 [![MIT License](https://img.shields.io/badge/License-MIT-65508A?style=flat-square&labelColor=C6D6E4)](LICENSE)
 
@@ -17,11 +18,11 @@ A washed-out steel-blue light theme for [Omarchy Linux](https://omarchy.org/) 4.
 
 ## Snow Companion of the Frozen Star
 
-Across an empty plain of windblown snow, a pale ringed gas giant hangs low in the cold sky with a small crescent moon beside it. Far on the left horizon, a jagged spire rises from a rocky ridge through a thin band of cream haze.
+A pale ringed planet hangs low over a wide plain of snow. A small crescent moon sits to its left. On the far left horizon, a jagged spire rises from a rocky ridge into pale cream mist.
 
-A lone automaton in weathered ivory ceramic walks across the white crust and leaves a single line of footprints behind. Dark slate joints click softly in the still air. Halfway across the flat snowfield, it stops and lowers itself onto both knees.
+A lone automaton in scuffed ivory ceramic walks across the crust and leaves a line of footprints behind. Its dark slate joints click in the cold air. Midway across the flat snow, it stops and drops to both knees.
 
-With slow, careful fingers, it rolls two round balls of snow and sets the smaller one on top. It packs two stubby little arms onto the sides. Then it cups the round head between both articulated palms and smooths the front flat. It adds no eyes and no mouth, only a blank faceplate like its own. Under the washed-out steel-blue sky, the two faceless figures share the silence of the frozen plain.
+With slow fingers, it packs two round balls of snow and sets the smaller one on top. It presses two stubby arms onto the sides. Then it holds the round head between both hands and smooths the front flat. The snow figure has no eyes and no mouth, only a blank face like its builder. Both sit still under the washed-out steel-blue sky.
 
 ## Gallery
 
