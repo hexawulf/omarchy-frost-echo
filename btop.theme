@@ -1,0 +1,97 @@
+# Frost Echo (寒星雪偶) — btop Washed-Out Steel-Blue Light Theme
+# Pale frosted steel-blue canvas (#D6E2EC) with deep titanium-slate ink (#1B2A3B),
+# glacial steel blue, glacier teal, boreal pine-sage, horizon ochre, and twilight rose.
+
+# Main background
+theme[main_bg]="#d6e2ec"
+
+# Main text color
+theme[main_fg]="#1b2a3b"
+
+# Title color for boxes
+theme[title]="#1b2a3b"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#2f5d8a"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#b3c7da"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#14202e"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#455d76"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#32485e"
+
+# Background color of the percentage meters
+theme[meter_bg]="#c6d6e4"
+
+# Misc colors for processes box
+theme[proc_misc]="#226a7a"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#2f5d8a"
+theme[mem_box]="#326b58"
+theme[net_box]="#226a7a"
+theme[proc_box]="#65508a"
+
+# Box divider line and small boxes line color
+theme[div_line]="#9bb3c9"
+
+# Temperature graph color (Boreal Pine-Sage -> Horizon Ochre -> Cold Twilight Rose)
+theme[temp_start]="#326b58"
+theme[temp_mid]="#7d5a1f"
+theme[temp_end]="#9e3e47"
+
+# CPU graph colors (Glacier Teal -> Arctic Steel Blue -> Twilight Slate-Violet)
+theme[cpu_start]="#226a7a"
+theme[cpu_mid]="#2f5d8a"
+theme[cpu_end]="#65508a"
+
+# Mem/Disk free meter
+theme[free_start]="#326b58"
+theme[free_mid]="#226a7a"
+theme[free_end]="#2f5d8a"
+
+# Mem/Disk cached meter
+theme[cached_start]="#3e72a6"
+theme[cached_mid]="#2f5d8a"
+theme[cached_end]="#65508a"
+
+# Mem/Disk available meter
+theme[available_start]="#3e7f69"
+theme[available_mid]="#2d7f91"
+theme[available_end]="#3e72a6"
+
+# Mem/Disk used meter
+theme[used_start]="#7d5a1f"
+theme[used_mid]="#914d22"
+theme[used_end]="#9e3e47"
+
+# Download graph colors
+theme[download_start]="#226a7a"
+theme[download_mid]="#2f5d8a"
+theme[download_end]="#65508a"
+
+# Upload graph colors
+theme[upload_start]="#326b58"
+theme[upload_mid]="#7d5a1f"
+theme[upload_end]="#914d22"
+
+# Process box color gradient
+theme[process_start]="#226a7a"
+theme[process_mid]="#2f5d8a"
+theme[process_end]="#9e3e47"
+
+# Graph gradient colors (pale frosted steel-blue to deep slate and glacial steel blue)
+theme[gradient_color_0]="#d6e2ec"
+theme[gradient_color_1]="#c6d6e4"
+theme[gradient_color_2]="#b5c8da"
+theme[gradient_color_3]="#455d76"
+theme[gradient_color_4]="#32485e"
+theme[gradient_color_5]="#1b2a3b"
+theme[gradient_color_6]="#2f5d8a"
+theme[gradient_color_7]="#9e3e47"
