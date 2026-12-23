@@ -4,6 +4,8 @@
 
 A washed-out steel-blue light theme for [Omarchy Linux](https://omarchy.org/) 4.6. Includes a standalone [Ghostty](https://ghostty.org/) theme, a custom snowman-robot [Fastfetch](https://github.com/fastfetch-cli/fastfetch) theme, and a zoom intro.
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/frost-echo)
+
 [![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-2F5D8A?style=flat-square&labelColor=C6D6E4)](https://omarchy.org/)
 [![Light Theme](https://img.shields.io/badge/Mode-Steel%20Blue%20Light-3E72A6?style=flat-square&labelColor=C6D6E4)](#color-palette)
 [![Winter Competition](https://img.shields.io/badge/Omarchy%20Marketplace-Winter%20Competition-587A9C?style=flat-square&labelColor=C6D6E4)](#credits-and-license)
