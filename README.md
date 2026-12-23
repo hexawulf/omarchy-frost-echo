@@ -2,14 +2,14 @@
 
 # Frost Echo — 寒星雪偶
 
-A washed-out steel-blue light theme for [Omarchy Linux](https://omarchy.org/) 4.6. Includes a standalone [Ghostty](https://ghostty.org/) theme, a custom snowman-robot [Fastfetch](https://github.com/fastfetch-cli/fastfetch) theme, and an optional FFmpeg zoom intro.
+A washed-out steel-blue light theme for [Omarchy Linux](https://omarchy.org/) 4.6. Includes a standalone [Ghostty](https://ghostty.org/) theme, a custom snowman-robot [Fastfetch](https://github.com/fastfetch-cli/fastfetch) theme, and a zoom intro.
 
 [![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-2F5D8A?style=flat-square&labelColor=C6D6E4)](https://omarchy.org/)
 [![Light Theme](https://img.shields.io/badge/Mode-Steel%20Blue%20Light-3E72A6?style=flat-square&labelColor=C6D6E4)](#color-palette)
 [![Winter Competition](https://img.shields.io/badge/Omarchy%20Marketplace-Winter%20Competition-587A9C?style=flat-square&labelColor=C6D6E4)](#credits-and-license)
 [![Ghostty Extra](https://img.shields.io/badge/Ghostty-Standalone%20Theme-226A7A?style=flat-square&labelColor=C6D6E4)](#2-standalone-ghostty-theme)
 [![Fastfetch Extra](https://img.shields.io/badge/Fastfetch-Snowman%20Robot%20Theme-3E7F69?style=flat-square&labelColor=C6D6E4)](#4-optional-snowman-robot-fastfetch-theme)
-[![FFmpeg Zoom Effect](https://img.shields.io/badge/Intro-FFmpeg%20Zoom-326B58?style=flat-square&labelColor=C6D6E4)](#3-optional-ffmpeg-zoom-in-effect-on-load)
+[![FFmpeg Zoom Effect](https://img.shields.io/badge/Intro-FFmpeg%20Zoom-326B58?style=flat-square&labelColor=C6D6E4)](#3-zoom-intro)
 [![MIT License](https://img.shields.io/badge/License-MIT-65508A?style=flat-square&labelColor=C6D6E4)](LICENSE)
 
 </div>
@@ -32,7 +32,7 @@ With slow fingers, it packs two round balls of snow and sets the smaller one on 
 
 ### Zoom-in load effect
 
-Run the included FFmpeg script to render a 3-second, 60 fps ease-out zoom intro from the wallpaper. The clip eases to the exact 1.00x static wallpaper frame, so the handoff shows no jump.
+The theme includes a 5-second, 60 fps zoom intro. It starts slightly closer and eases out to the full wallpaper. The last frame matches the wallpaper. Omarchy plays it at login and when you select the theme.
 
 ![Zoom-in load effect preview](screenshots/zoom-preview.webp)
 
@@ -95,6 +95,7 @@ This repository follows Omarchy 4.6 security rules. It keeps Lua and terminal co
 - `chromium.theme`: Washed-out steel-blue window frame tint (`198,214,228`) for Chromium.
 - `light.mode`: Empty light-mode marker file for compatibility across Omarchy versions.
 - `backgrounds/01-frost-echo.jpeg`: Full-resolution `2720x1530` artwork preserved without recompression.
+- `backgrounds/intros/01-frost-echo.mp4`: 5-second zoom intro (2560x1440, 60 fps, H.264).
 - `extras/ghostty/frost-echo`: Standalone drop-in Ghostty theme with `#D6E2EC` background, `#1B2A3B` text, `#2F5D8A` cursor, `#B3C7DA` selection, `#9BB3C9` split divider, and all 16 ANSI colors.
 - `extras/zoom-on-load/`: Reproducible FFmpeg generator (`render-zoom-intro.sh`), non-blocking Wayland player (`play-zoom-on-load.sh`), and opt-in Omarchy hook installer (`install-hook.sh`).
 - `extras/fastfetch/`: Custom snowman-robot pixel art (`logo.txt`), light steel-blue Fastfetch layout (`config.jsonc`), and Omarchy `theme-set.d` hook installer (`install-hook.sh`) that switches Fastfetch automatically when Frost Echo is active.
@@ -141,46 +142,17 @@ theme = frost-echo
 
 3. Reload open Ghostty windows with `Ctrl + Shift + ,` or `omarchy-restart-terminal`.
 
-### 3. Optional FFmpeg zoom-in effect on load
+### 3. Zoom intro
 
-This repository keeps raw video files out of Git. Render the 60 fps intro locally from `backgrounds/01-frost-echo.jpeg` with FFmpeg.
+You do not need to install anything. Omarchy plays `backgrounds/intros/01-frost-echo.mp4` at login and when you select the theme.
 
-Dependencies: `ffmpeg` (required to render), plus either Omarchy's built-in `owe` wallpaper engine or `mpvpaper` for playback.
-
-1. Preview the command with a dry run:
+The video is 2560x1440. To make another size, install the theme from this repository and render it with `ffmpeg`. This example replaces the video with a 4K version:
 
 ```bash
-~/.config/omarchy/themes/frost-echo/extras/zoom-on-load/render-zoom-intro.sh --dry-run
+~/.config/omarchy/themes/frost-echo/extras/zoom-on-load/install-hook.sh --mode native --res 3840x2160
 ```
 
-2. Render a 1080p or 1440p clip on demand:
-
-```bash
-~/.config/omarchy/themes/frost-echo/extras/zoom-on-load/render-zoom-intro.sh \
-  --res 2560x1440 --fps 60 --duration 3.0 --zoom 1.08
-```
-
-Pass `--direction in` if you prefer a gentle push-in (`1.00x` to `1.08x`). The default `--direction settle` eases out from `1.08x` to `1.00x` around the kneeling robot and snow-robot so the last frame matches the static wallpaper.
-
-3. Install the on-load effect as an Omarchy `theme-set.d` hook:
-
-```bash
-~/.config/omarchy/themes/frost-echo/extras/zoom-on-load/install-hook.sh
-```
-
-Or render directly into Omarchy's native `backgrounds/intros/` folder so `owe` plays it at login and on theme switches:
-
-```bash
-~/.config/omarchy/themes/frost-echo/extras/zoom-on-load/install-hook.sh --mode native --res 2560x1440
-```
-
-4. Test playback directly at any time:
-
-```bash
-~/.config/omarchy/themes/frost-echo/extras/zoom-on-load/play-zoom-on-load.sh
-```
-
-To remove the hook and cached video later, run `install-hook.sh --uninstall`.
+To turn all Omarchy intros off, run `omarchy theme bg intro disable`.
 
 ### 4. Optional snowman-robot Fastfetch theme
 

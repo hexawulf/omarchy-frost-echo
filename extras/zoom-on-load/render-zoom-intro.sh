@@ -2,7 +2,7 @@
 # Author: Erling Wulf Weinreich (0xWulf) <dev@0xwulf.dev>
 # Description: Render a smooth, supersampled FFmpeg ease-out zoom intro video
 #              and optional looping WebP preview from the Frost Echo wallpaper.
-# Modified: 2026-12-22
+# Modified: 2026-12-23
 
 set -euo pipefail
 
@@ -13,8 +13,8 @@ INPUT="$REPO_ROOT/backgrounds/01-frost-echo.jpeg"
 OUTPUT="${XDG_CACHE_HOME:-$HOME/.cache}/omarchy/frost-echo/01-frost-echo-zoom.mp4"
 RES="1920x1080"
 FPS="60"
-DURATION="3.0"
-ZOOM="1.08"
+DURATION="5.0"
+ZOOM="1.12"
 DIRECTION="settle"
 SUPERSAMPLE="3"
 PREVIEW_WEBP=""
@@ -29,10 +29,10 @@ Options:
   --out PATH           Output MP4 path (default: ~/.cache/omarchy/frost-echo/01-frost-echo-zoom.mp4)
   --res WxH            Output resolution, e.g. 1920x1080, 2560x1440, 3840x2160 (default: 1920x1080)
   --fps N              Output frame rate (default: 60)
-  --duration SEC       Clip duration in seconds (default: 3.0)
-  --zoom FACTOR        Peak zoom factor > 1.0 (default: 1.08)
-  --direction MODE     "settle" (1.08x -> 1.00x, matches static wallpaper cleanly)
-                       or "in" (1.00x -> 1.08x gentle push-in) (default: settle)
+  --duration SEC       Clip duration in seconds (default: 5.0)
+  --zoom FACTOR        Peak zoom factor > 1.0 (default: 1.12)
+  --direction MODE     "settle" (1.12x -> 1.00x, matches static wallpaper cleanly)
+                       or "in" (1.00x -> 1.12x gentle push-in) (default: settle)
   --supersample N      Supersampling multiplier for jitter-free crop (default: 3)
   --preview-webp PATH  Also render a compact animated WebP preview (768x432, 16fps)
   --dry-run            Print the FFmpeg command without executing it
