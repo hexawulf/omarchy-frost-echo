@@ -99,7 +99,7 @@ This repository follows Omarchy 4.6 security rules. It keeps Lua and terminal co
 - `backgrounds/01-frost-echo.jpeg`: Full-resolution `2720x1530` artwork preserved without recompression.
 - `backgrounds/intros/01-frost-echo.mp4`: 5-second zoom intro (2560x1440, 60 fps, H.264).
 - `extras/ghostty/frost-echo`: Standalone drop-in Ghostty theme with `#D6E2EC` background, `#1B2A3B` text, `#2F5D8A` cursor, `#B3C7DA` selection, `#9BB3C9` split divider, and all 16 ANSI colors.
-- `extras/fastfetch/`: Custom snowman-robot pixel art (`logo.txt`) and light steel-blue Fastfetch layout (`config.jsonc`).
+- `extras/fastfetch/`: Custom snowman-robot pixel art (`logo.txt`) and light steel-blue Fastfetch layout (`config.jsonc`), and a compact version of both (`config-compact.jsonc`, `logo-compact.txt`).
 - `preview.png` and `screenshots/`: Live desktop hero, Ghostty coding and ANSI view, tiled Hyprland layout with Omarchy menu, palette card, and looping WebP zoom preview.
 
 ## Installation
@@ -159,7 +159,9 @@ To turn all Omarchy intros off, run `omarchy theme bg intro disable`.
 
 ### 4. Optional snowman-robot Fastfetch theme
 
-Frost Echo ships a custom Fastfetch layout with true-color half-block pixel art of the kneeling robot, its snow companion, and the ringed gas giant.
+Frost Echo has its own Fastfetch layout with true-color pixel art. It shows the kneeling robot, its snowman, and the ringed planet.
+
+![Frost Echo Fastfetch theme in Ghostty](screenshots/fastfetch.png)
 
 The [omarchy-theme-extras](https://github.com/hexawulf/omarchy-theme-extras) repository has an installer. It adds this layout and an Omarchy hook. Fastfetch then uses the layout while the theme is active and returns to your own layout with other themes. It keeps a copy of your current config as `default.jsonc`.
 
@@ -171,6 +173,18 @@ cd omarchy-theme-extras
 ```
 
 Run `./fastfetch-theme.sh uninstall frost-echo` to remove it. The layout needs a Nerd Font and a terminal with true color. This also works if you installed the theme from the Omarchy Marketplace.
+
+#### Compact layout for small screens
+
+The compact layout needs only 61 columns and 18 rows. It fits half of a 1366x768 laptop screen.
+
+![Frost Echo compact Fastfetch layout](screenshots/fastfetch-compact.png)
+
+```bash
+./fastfetch-theme.sh install frost-echo --compact
+```
+
+To go back to the full layout, run the same command without `--compact`.
 
 ## Credits and license
 
