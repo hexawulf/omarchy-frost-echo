@@ -59,9 +59,9 @@ Every tone comes from the pigments in `backgrounds/01-frost-echo.jpeg`. Primary 
 | `foreground` | Primary body text | `#1B2A3B` | `oklch(0.280 0.0376 252.2)` | 11.07:1 | Dark titanium-slate joints |
 | `bright_foreground` | Bold ink and emphasis | `#111C28` | `oklch(0.222 0.0284 251.3)` | 13.07:1 | Deep mechanical shadow |
 | `light_foreground` | Secondary ink | `#32485E` | `oklch(0.393 0.0465 249.1)` | 7.17:1 | Shaded zenith steel blue |
-| `muted` | Comments and dim labels (4.59:1 on bar) | `#455D76` | `oklch(0.469 0.0501 250.0)` | 5.18:1 | Upper-sky slate and distant spire |
-| `accent` / `icon_mark` | Active focus, cursor, and icons | `#2F5D8A` | `oklch(0.467 0.0893 249.8)` | 5.22:1 | Glacial steel blue |
-| `hyprland_active_border` | Active window border | `#2F5D8A` to `#7D9AB7` | `oklch(0.467 0.0893 249.8)` to `oklch(0.675 0.0540 248.6)` | border | Upper-sky steel gradient |
+| `muted` | Comments and dim labels (4.87:1 on bar) | `#425972` | `oklch(0.456 0.0498 251.0)` | 5.49:1 | Upper-sky slate and distant spire |
+| `accent` / `icon_mark` | Active focus, cursor, and icons | `#2B5685` | `oklch(0.446 0.0913 252.4)` | 5.75:1 | Glacial steel blue |
+| `hyprland_active_border` | Active window border | `#2B5685` to `#7D9AB7` | `oklch(0.446 0.0913 252.4)` to `oklch(0.675 0.0540 248.6)` | border | Upper-sky steel gradient |
 | `hyprland_inactive_border` | Inactive window border | `#9BB3C9` | `oklch(0.756 0.0413 246.0)` | border | Snow-robot shadow blue |
 
 ### Semantic and ANSI 16 colors
@@ -69,23 +69,23 @@ Every tone comes from the pigments in `backgrounds/01-frost-echo.jpeg`. Primary 
 | Slot | Name | Hex | OKLCH | Contrast on `#D6E2EC` | Artwork source |
 |---|---|---|---|---|---|
 | Black (`0`) | Deep slate | `#243447` | `oklch(0.320 0.0402 253.2)` | 9.62:1 | Articulated joint plating |
-| Bright Black (`8`) | Steel slate | `#4B637A` | `oklch(0.490 0.0470 247.7)` | 4.74:1 | Distant rock shadow |
-| Red (`1`) | Cold twilight rose | `#9E3E47` | `oklch(0.497 0.1279 17.4)` | 4.93:1 | Dusk rose accent |
-| Bright Red (`9`) | Bright twilight rose | `#B54B55` | `oklch(0.554 0.1378 17.1)` | 3.89:1 | Warm dusk highlight |
-| Green (`2`) | Boreal pine-sage | `#326B58` | `oklch(0.483 0.0681 169.2)` | 4.72:1 | Cold polar pine |
-| Bright Green (`10`) | Bright boreal sage | `#3E7F69` | `oklch(0.547 0.0759 169.0)` | 3.59:1 | Frosted lichen |
-| Yellow (`3`) | Horizon ochre | `#7D5A1F` | `oklch(0.493 0.0873 76.9)` | 4.75:1 | Darkened warm horizon haze |
-| Bright Yellow (`11`) | Bright horizon ochre | `#926A27` | `oklch(0.553 0.0970 76.9)` | 3.70:1 | Ceramic rim warmth |
-| Blue (`4`) | Arctic steel blue | `#2F5D8A` | `oklch(0.467 0.0893 249.8)` | 5.22:1 | Upper polar sky |
-| Bright Blue (`12`) | Bright steel blue | `#3E72A6` | `oklch(0.540 0.0993 250.1)` | 3.83:1 | Mid-sky frost tone |
-| Magenta (`5`) | Twilight slate-violet | `#65508A` | `oklch(0.478 0.0936 299.5)` | 5.20:1 | High-altitude twilight |
-| Bright Magenta (`13`) | Bright slate-violet | `#7A63A1` | `oklch(0.548 0.0973 300.3)` | 3.86:1 | Soft upper-sky violet |
-| Cyan (`6`) | Glacier teal | `#226A7A` | `oklch(0.487 0.0735 215.6)` | 4.68:1 | Deep snow-drift shadow |
-| Bright Cyan (`14`) | Bright glacier teal | `#2D7F91` | `oklch(0.555 0.0819 215.1)` | 3.50:1 | Translucent gas-giant mist |
+| Bright Black (`8`) | Steel slate | `#425972` | `oklch(0.456 0.0498 251.0)` | 5.49:1 | Distant rock shadow |
+| Red (`1`) | Cold twilight rose | `#963742` | `oklch(0.474 0.1275 16.5)` | 5.46:1 | Dusk rose accent |
+| Bright Red (`9`) | Bright twilight rose | `#AD4550` | `oklch(0.533 0.1362 16.6)` | 4.26:1 | Warm dusk highlight |
+| Green (`2`) | Boreal pine-sage | `#2B6343` | `oklch(0.452 0.0797 156.1)` | 5.37:1 | Cold polar pine |
+| Bright Green (`10`) | Bright boreal sage | `#397854` | `oklch(0.520 0.0873 156.5)` | 4.00:1 | Frosted lichen |
+| Yellow (`3`) | Horizon ochre | `#735219` | `oklch(0.463 0.0840 77.1)` | 5.41:1 | Darkened warm horizon haze |
+| Bright Yellow (`11`) | Bright horizon ochre | `#8A6322` | `oklch(0.528 0.0945 76.4)` | 4.10:1 | Ceramic rim warmth |
+| Blue (`4`) | Arctic steel blue | `#2B5685` | `oklch(0.446 0.0913 252.4)` | 5.75:1 | Upper polar sky |
+| Bright Blue (`12`) | Bright steel blue | `#3A6CA1` | `oklch(0.521 0.1002 251.5)` | 4.15:1 | Mid-sky frost tone |
+| Magenta (`5`) | Twilight slate-violet | `#624B88` | `oklch(0.464 0.0989 300.0)` | 5.54:1 | High-altitude twilight |
+| Bright Magenta (`13`) | Bright slate-violet | `#765E9E` | `oklch(0.533 0.1009 300.3)` | 4.13:1 | Soft upper-sky violet |
+| Cyan (`6`) | Glacier teal | `#16626C` | `oklch(0.457 0.0715 208.2)` | 5.32:1 | Deep snow-drift shadow |
+| Bright Cyan (`14`) | Bright glacier teal | `#1F7885` | `oklch(0.528 0.0821 209.4)` | 3.91:1 | Translucent gas-giant mist |
 | White (`7`) | Ceramic mist | `#C3D2DF` | `oklch(0.856 0.0243 244.2)` | 1.17:1 | Shaded ceramic plating |
 | Bright White (`15`) | Glacial snow | `#EDF3F8` | `oklch(0.961 0.0093 242.8)` | 1.18:1 | Sunlit windblown snow |
-| Orange | Ceramic ochre | `#914D22` | `oklch(0.495 0.1072 50.1)` | 4.85:1 | Darkened ivory-ochre rim |
-| Brown | Weathered alloy | `#6A533E` | `oklch(0.460 0.0444 63.8)` | 5.46:1 | Scuffed ceramic edge |
+| Orange | Ceramic ochre | `#8C481E` | `oklch(0.478 0.1071 49.2)` | 5.21:1 | Darkened ivory-ochre rim |
+| Brown | Weathered alloy | `#644D38` | `oklch(0.439 0.0449 63.6)` | 5.99:1 | Scuffed ceramic edge |
 
 ## What this theme includes
 

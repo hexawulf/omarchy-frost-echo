@@ -12,7 +12,7 @@ theme[main_fg]="#1b2a3b"
 theme[title]="#1b2a3b"
 
 # Highlight color for keyboard shortcuts
-theme[hi_fg]="#2f5d8a"
+theme[hi_fg]="#2b5685"
 
 # Background color of selected item in processes box
 theme[selected_bg]="#b3c7da"
@@ -21,7 +21,7 @@ theme[selected_bg]="#b3c7da"
 theme[selected_fg]="#14202e"
 
 # Color of inactive/disabled text
-theme[inactive_fg]="#455d76"
+theme[inactive_fg]="#425972"
 
 # Color of text appearing on top of graphs
 theme[graph_text]="#32485e"
@@ -30,26 +30,26 @@ theme[graph_text]="#32485e"
 theme[meter_bg]="#c6d6e4"
 
 # Misc colors for processes box
-theme[proc_misc]="#226a7a"
+theme[proc_misc]="#16626c"
 
 # CPU, Memory, Network, Proc box outline colors
-theme[cpu_box]="#2f5d8a"
-theme[mem_box]="#326b58"
-theme[net_box]="#226a7a"
-theme[proc_box]="#65508a"
+theme[cpu_box]="#2b5685"
+theme[mem_box]="#2b6343"
+theme[net_box]="#16626c"
+theme[proc_box]="#624b88"
 
 # Box divider line and small boxes line color
 theme[div_line]="#9bb3c9"
 
 # Temperature graph color (Boreal Pine-Sage -> Horizon Ochre -> Cold Twilight Rose)
-theme[temp_start]="#326b58"
-theme[temp_mid]="#7d5a1f"
-theme[temp_end]="#9e3e47"
+theme[temp_start]="#2b6343"
+theme[temp_mid]="#735219"
+theme[temp_end]="#963742"
 
 # CPU graph colors (Glacier Teal -> Arctic Steel Blue -> Twilight Slate-Violet)
-theme[cpu_start]="#226a7a"
-theme[cpu_mid]="#2f5d8a"
-theme[cpu_end]="#65508a"
+theme[cpu_start]="#16626c"
+theme[cpu_mid]="#2b5685"
+theme[cpu_end]="#624b88"
 
 # Mem/Disk free meter
 theme[free_start]="#326b58"

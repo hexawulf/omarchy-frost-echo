@@ -1,6 +1,6 @@
 # Frost Echo (寒星雪偶) — Standalone Washed-Out Steel-Blue Light Theme for Ghostty
 # Pale icy steel-blue canvas (#D6E2EC), deep titanium-slate ink (#1B2A3B),
-# glacial steel-blue accent, boreal pine-sage, horizon ochre, and twilight rose.
+# glacial steel-blue accent, boreal pine, glacier teal, horizon ochre, and twilight rose.
 #
 # Install:
 #   mkdir -p ~/.config/ghostty/themes
@@ -12,7 +12,7 @@
 background = #D6E2EC
 foreground = #1B2A3B
 
-cursor-color = #2F5D8A
+cursor-color = #2B5685
 cursor-text = #EBF2F7
 
 selection-background = #B3C7DA
@@ -20,22 +20,22 @@ selection-foreground = #14202E
 
 split-divider-color = #9BB3C9
 
-# Normal colors (0-7: WCAG AA+ contrast on #D6E2EC)
+# Normal colors (0-7: WCAG AA+ >= 5.3:1 contrast on #D6E2EC)
 palette = 0=#243447
-palette = 1=#9E3E47
-palette = 2=#326B58
-palette = 3=#7D5A1F
-palette = 4=#2F5D8A
-palette = 5=#65508A
-palette = 6=#226A7A
+palette = 1=#963742
+palette = 2=#2B6343
+palette = 3=#735219
+palette = 4=#2B5685
+palette = 5=#624B88
+palette = 6=#16626C
 palette = 7=#C3D2DF
 
 # Bright colors (8-15)
-palette = 8=#4B637A
-palette = 9=#B54B55
-palette = 10=#3E7F69
-palette = 11=#926A27
-palette = 12=#3E72A6
-palette = 13=#7A63A1
-palette = 14=#2D7F91
+palette = 8=#425972
+palette = 9=#AD4550
+palette = 10=#397854
+palette = 11=#8A6322
+palette = 12=#3A6CA1
+palette = 13=#765E9E
+palette = 14=#1F7885
 palette = 15=#EDF3F8

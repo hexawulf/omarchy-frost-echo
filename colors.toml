@@ -4,14 +4,14 @@
 # cool snow shadows, warm-ivory ceramic plating, and dark slate mechanical joints.
 mode = "light"
 
-accent = "#2f5d8a"
+accent = "#2b5685"
 selection = "#b3c7da"
 selection_foreground = "#14202e"
-muted = "#455d76"
+muted = "#425972"
 
-# Active border: glacial steel blue (#2F5D8A) gliding into mid-sky steel blue (#7D9AB7).
+# Active border: glacial steel blue (#2B5685) gliding into mid-sky steel blue (#7D9AB7).
 # Inactive border: muted frost slate (#9BB3C9).
-hyprland_active_border = "rgba(2f5d8aee) rgba(7d9ab7ee) 45deg"
+hyprland_active_border = "rgba(2b5685ee) rgba(7d9ab7ee) 45deg"
 hyprland_inactive_border = "rgba(9bb3c9cc)"
 
 background = "#d6e2ec"
@@ -20,27 +20,27 @@ darker_background = "#b5c8da"
 lighter_background = "#e5edf4"
 
 foreground = "#1b2a3b"
-dark_foreground = "#455d76"
+dark_foreground = "#425972"
 light_foreground = "#32485e"
 bright_foreground = "#111c28"
 
-red = "#9e3e47"
-yellow = "#7d5a1f"
-orange = "#914d22"
-green = "#326b58"
-cyan = "#226a7a"
-blue = "#2f5d8a"
-magenta = "#65508a"
-brown = "#6a533e"
+red = "#963742"
+yellow = "#735219"
+orange = "#8c481e"
+green = "#2b6343"
+cyan = "#16626c"
+blue = "#2b5685"
+magenta = "#624b88"
+brown = "#644d38"
 
-bright_red = "#b54b55"
-bright_yellow = "#926a27"
-bright_green = "#3e7f69"
-bright_cyan = "#2d7f91"
-bright_blue = "#3e72a6"
-bright_magenta = "#7a63a1"
+bright_red = "#ad4550"
+bright_yellow = "#8a6322"
+bright_green = "#397854"
+bright_cyan = "#1f7885"
+bright_blue = "#3a6ca1"
+bright_magenta = "#765e9e"
 
 # Signature glacial steel blue mark for Omarchy app icons and boot splash.
-icon_mark = "#2f5d8a"
-splash_accent = "#2f5d8a"
+icon_mark = "#2b5685"
+splash_accent = "#2b5685"
 splash_foreground = "#1b2a3b"
