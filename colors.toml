@@ -1,7 +1,7 @@
 # Frost Echo (寒星雪偶)
-# Steel-blue light theme, colors from
-# backgrounds/01-frost-echo.jpeg: arctic sky, icy mist,
-# cool snow shadows, and dark slate joints.
+# Steel-blue light theme. Wallpaper colors:
+# arctic sky, icy mist, cool snow shadows,
+# and dark slate joints.
 mode = "light"
 
 accent = "#2b5685"
