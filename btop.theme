@@ -30,68 +30,68 @@ theme[graph_text]="#32485e"
 theme[meter_bg]="#c6d6e4"
 
 # Misc colors for processes box
-theme[proc_misc]="#16626c"
+theme[proc_misc]="#006763"
 
 # CPU, Memory, Network, Proc box outline colors
 theme[cpu_box]="#2b5685"
-theme[mem_box]="#2b6343"
-theme[net_box]="#16626c"
-theme[proc_box]="#624b88"
+theme[mem_box]="#336822"
+theme[net_box]="#006763"
+theme[proc_box]="#674ba8"
 
 # Box divider line and small boxes line color
 theme[div_line]="#9bb3c9"
 
 # Temperature graph color (Boreal Pine-Sage -> Horizon Ochre -> Cold Twilight Rose)
-theme[temp_start]="#2b6343"
-theme[temp_mid]="#735219"
-theme[temp_end]="#963742"
+theme[temp_start]="#336822"
+theme[temp_mid]="#683d04"
+theme[temp_end]="#7f2c41"
 
 # CPU graph colors (Glacier Teal -> Arctic Steel Blue -> Twilight Slate-Violet)
-theme[cpu_start]="#16626c"
+theme[cpu_start]="#006763"
 theme[cpu_mid]="#2b5685"
-theme[cpu_end]="#624b88"
+theme[cpu_end]="#674ba8"
 
 # Mem/Disk free meter
-theme[free_start]="#326b58"
-theme[free_mid]="#226a7a"
-theme[free_end]="#2f5d8a"
+theme[free_start]="#336822"
+theme[free_mid]="#006763"
+theme[free_end]="#2b5685"
 
 # Mem/Disk cached meter
-theme[cached_start]="#3e72a6"
-theme[cached_mid]="#2f5d8a"
-theme[cached_end]="#65508a"
+theme[cached_start]="#3a6ca1"
+theme[cached_mid]="#2b5685"
+theme[cached_end]="#674ba8"
 
 # Mem/Disk available meter
-theme[available_start]="#3e7f69"
-theme[available_mid]="#2d7f91"
-theme[available_end]="#3e72a6"
+theme[available_start]="#458033"
+theme[available_mid]="#1d807b"
+theme[available_end]="#3a6ca1"
 
 # Mem/Disk used meter
-theme[used_start]="#7d5a1f"
-theme[used_mid]="#914d22"
-theme[used_end]="#9e3e47"
+theme[used_start]="#683d04"
+theme[used_mid]="#8c481e"
+theme[used_end]="#7f2c41"
 
 # Download graph colors
-theme[download_start]="#226a7a"
-theme[download_mid]="#2f5d8a"
-theme[download_end]="#65508a"
+theme[download_start]="#006763"
+theme[download_mid]="#2b5685"
+theme[download_end]="#674ba8"
 
 # Upload graph colors
-theme[upload_start]="#326b58"
-theme[upload_mid]="#7d5a1f"
-theme[upload_end]="#914d22"
+theme[upload_start]="#336822"
+theme[upload_mid]="#683d04"
+theme[upload_end]="#8c481e"
 
 # Process box color gradient
-theme[process_start]="#226a7a"
-theme[process_mid]="#2f5d8a"
-theme[process_end]="#9e3e47"
+theme[process_start]="#006763"
+theme[process_mid]="#2b5685"
+theme[process_end]="#7f2c41"
 
 # Graph gradient colors (pale frosted steel-blue to deep slate and glacial steel blue)
 theme[gradient_color_0]="#d6e2ec"
 theme[gradient_color_1]="#c6d6e4"
 theme[gradient_color_2]="#b5c8da"
-theme[gradient_color_3]="#455d76"
+theme[gradient_color_3]="#425972"
 theme[gradient_color_4]="#32485e"
 theme[gradient_color_5]="#1b2a3b"
-theme[gradient_color_6]="#2f5d8a"
-theme[gradient_color_7]="#9e3e47"
+theme[gradient_color_6]="#2b5685"
+theme[gradient_color_7]="#7f2c41"

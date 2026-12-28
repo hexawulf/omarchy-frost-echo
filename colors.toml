@@ -1,7 +1,7 @@
 # Frost Echo (寒星雪偶)
-# Washed-out steel-blue light theme built around backgrounds/01-frost-echo.jpeg:
-# muted arctic sky, pale icy mist, warm horizon haze, ringed gas giant,
-# cool snow shadows, warm-ivory ceramic plating, and dark slate mechanical joints.
+# Steel-blue light theme, colors from
+# backgrounds/01-frost-echo.jpeg: arctic sky, icy mist,
+# cool snow shadows, and dark slate joints.
 mode = "light"
 
 accent = "#2b5685"
@@ -9,7 +9,7 @@ selection = "#b3c7da"
 selection_foreground = "#14202e"
 muted = "#425972"
 
-# Active border: glacial steel blue (#2B5685) gliding into mid-sky steel blue (#7D9AB7).
+# Active border: steel blue, #2B5685 to #7D9AB7.
 # Inactive border: muted frost slate (#9BB3C9).
 hyprland_active_border = "rgba(2b5685ee) rgba(7d9ab7ee) 45deg"
 hyprland_inactive_border = "rgba(9bb3c9cc)"
@@ -24,23 +24,23 @@ dark_foreground = "#425972"
 light_foreground = "#32485e"
 bright_foreground = "#111c28"
 
-red = "#963742"
-yellow = "#735219"
+red = "#7f2c41"
+yellow = "#683d04"
 orange = "#8c481e"
-green = "#2b6343"
-cyan = "#16626c"
+green = "#336822"
+cyan = "#006763"
 blue = "#2b5685"
-magenta = "#624b88"
-brown = "#644d38"
+magenta = "#674ba8"
+brown = "#674f47"
 
-bright_red = "#ad4550"
-bright_yellow = "#8a6322"
-bright_green = "#397854"
-bright_cyan = "#1f7885"
+bright_red = "#9e4157"
+bright_yellow = "#84531b"
+bright_green = "#458033"
+bright_cyan = "#1d807b"
 bright_blue = "#3a6ca1"
-bright_magenta = "#765e9e"
+bright_magenta = "#7e5fc7"
 
-# Signature glacial steel blue mark for Omarchy app icons and boot splash.
+# Steel blue for app icons and boot splash.
 icon_mark = "#2b5685"
 splash_accent = "#2b5685"
 splash_foreground = "#1b2a3b"

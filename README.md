@@ -6,13 +6,13 @@ A washed-out steel-blue light theme for [Omarchy Linux](https://omarchy.org/) 4.
 
 [![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/frost-echo)
 
-[![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-2F5D8A?style=flat-square&labelColor=C6D6E4)](https://omarchy.org/)
-[![Light Theme](https://img.shields.io/badge/Mode-Steel%20Blue%20Light-3E72A6?style=flat-square&labelColor=C6D6E4)](#color-palette)
+[![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-2B5685?style=flat-square&labelColor=C6D6E4)](https://omarchy.org/)
+[![Light Theme](https://img.shields.io/badge/Mode-Steel%20Blue%20Light-3A6CA1?style=flat-square&labelColor=C6D6E4)](#color-palette)
 [![Winter Competition](https://img.shields.io/badge/Omarchy%20Marketplace-Winter%20Competition-587A9C?style=flat-square&labelColor=C6D6E4)](#credits-and-license)
-[![Ghostty Extra](https://img.shields.io/badge/Ghostty-Standalone%20Theme-226A7A?style=flat-square&labelColor=C6D6E4)](#2-standalone-ghostty-theme)
-[![Fastfetch Extra](https://img.shields.io/badge/Fastfetch-Snowman%20Robot%20Theme-3E7F69?style=flat-square&labelColor=C6D6E4)](#4-optional-snowman-robot-fastfetch-theme)
-[![FFmpeg Zoom Effect](https://img.shields.io/badge/Intro-FFmpeg%20Zoom-326B58?style=flat-square&labelColor=C6D6E4)](#3-zoom-intro)
-[![MIT License](https://img.shields.io/badge/License-MIT-65508A?style=flat-square&labelColor=C6D6E4)](LICENSE)
+[![Ghostty Extra](https://img.shields.io/badge/Ghostty-Standalone%20Theme-006763?style=flat-square&labelColor=C6D6E4)](#2-standalone-ghostty-theme)
+[![Fastfetch Extra](https://img.shields.io/badge/Fastfetch-Snowman%20Robot%20Theme-458033?style=flat-square&labelColor=C6D6E4)](#4-optional-snowman-robot-fastfetch-theme)
+[![FFmpeg Zoom Effect](https://img.shields.io/badge/Intro-FFmpeg%20Zoom-336822?style=flat-square&labelColor=C6D6E4)](#3-zoom-intro)
+[![MIT License](https://img.shields.io/badge/License-MIT-674BA8?style=flat-square&labelColor=C6D6E4)](LICENSE)
 
 </div>
 
@@ -44,7 +44,7 @@ The theme includes a 5-second, 60 fps zoom intro. It starts slightly closer and 
 
 ## Color palette
 
-Every tone comes from the pigments in `backgrounds/01-frost-echo.jpeg`. Primary text (`#1B2A3B`) reaches 11.07:1 WCAG 2.1 contrast on the `#D6E2EC` washed-out steel-blue canvas and 9.81:1 on the `#C6D6E4` top bar. Every normal ANSI color (`1` through `6`, plus `8`) passes 4.5:1 AA contrast on `#D6E2EC`.
+The surfaces, the ink, and the accent come from the pigments in `backgrounds/01-frost-echo.jpeg`. Primary text (`#1B2A3B`) reaches 11.07:1 WCAG 2.1 contrast on the `#D6E2EC` washed-out steel-blue canvas and 9.81:1 on the `#C6D6E4` top bar. Every normal ANSI color (`1` through `6`, plus `8`) passes 4.5:1 AA contrast on `#D6E2EC`. The lowest is 5.07:1. The code colors stay clearly apart, also in simulated red-green color blindness.
 
 ### Surfaces, ink, and borders
 
@@ -70,35 +70,35 @@ Every tone comes from the pigments in `backgrounds/01-frost-echo.jpeg`. Primary 
 |---|---|---|---|---|---|
 | Black (`0`) | Deep slate | `#243447` | `oklch(0.320 0.0402 253.2)` | 9.62:1 | Articulated joint plating |
 | Bright Black (`8`) | Steel slate | `#425972` | `oklch(0.456 0.0498 251.0)` | 5.49:1 | Distant rock shadow |
-| Red (`1`) | Cold twilight rose | `#963742` | `oklch(0.474 0.1275 16.5)` | 5.46:1 | Dusk rose accent |
-| Bright Red (`9`) | Bright twilight rose | `#AD4550` | `oklch(0.533 0.1362 16.6)` | 4.26:1 | Warm dusk highlight |
-| Green (`2`) | Boreal pine-sage | `#2B6343` | `oklch(0.452 0.0797 156.1)` | 5.37:1 | Cold polar pine |
-| Bright Green (`10`) | Bright boreal sage | `#397854` | `oklch(0.520 0.0873 156.5)` | 4.00:1 | Frosted lichen |
-| Yellow (`3`) | Horizon ochre | `#735219` | `oklch(0.463 0.0840 77.1)` | 5.41:1 | Darkened warm horizon haze |
-| Bright Yellow (`11`) | Bright horizon ochre | `#8A6322` | `oklch(0.528 0.0945 76.4)` | 4.10:1 | Ceramic rim warmth |
+| Red (`1`) | Cold twilight rose | `#7F2C41` | `oklch(0.421 0.1158 8.1)` | 6.82:1 | Dusk rose accent |
+| Bright Red (`9`) | Bright twilight rose | `#9E4157` | `oklch(0.506 0.1251 8.0)` | 4.76:1 | Warm dusk highlight |
+| Green (`2`) | Boreal moss green | `#336822` | `oklch(0.464 0.1166 138.9)` | 5.07:1 | Cold polar pine |
+| Bright Green (`10`) | Bright boreal moss | `#458033` | `oklch(0.542 0.1264 139.0)` | 3.63:1 | Frosted lichen |
+| Yellow (`3`) | Dark horizon umber | `#683D04` | `oklch(0.403 0.0877 65.5)` | 7.06:1 | Darkened warm horizon haze |
+| Bright Yellow (`11`) | Horizon umber | `#84531B` | `oklch(0.487 0.0950 65.1)` | 4.93:1 | Ceramic rim warmth |
 | Blue (`4`) | Arctic steel blue | `#2B5685` | `oklch(0.446 0.0913 252.4)` | 5.75:1 | Upper polar sky |
 | Bright Blue (`12`) | Bright steel blue | `#3A6CA1` | `oklch(0.521 0.1002 251.5)` | 4.15:1 | Mid-sky frost tone |
-| Magenta (`5`) | Twilight slate-violet | `#624B88` | `oklch(0.464 0.0989 300.0)` | 5.54:1 | High-altitude twilight |
-| Bright Magenta (`13`) | Bright slate-violet | `#765E9E` | `oklch(0.533 0.1009 300.3)` | 4.13:1 | Soft upper-sky violet |
-| Cyan (`6`) | Glacier teal | `#16626C` | `oklch(0.457 0.0715 208.2)` | 5.32:1 | Deep snow-drift shadow |
-| Bright Cyan (`14`) | Bright glacier teal | `#1F7885` | `oklch(0.528 0.0821 209.4)` | 3.91:1 | Translucent gas-giant mist |
+| Magenta (`5`) | Twilight slate-violet | `#674BA8` | `oklch(0.489 0.1436 294.4)` | 5.07:1 | High-altitude twilight |
+| Bright Magenta (`13`) | Bright slate-violet | `#7E5FC7` | `oklch(0.566 0.1559 294.7)` | 3.67:1 | Soft upper-sky violet |
+| Cyan (`6`) | Glacier teal | `#006763` | `oklch(0.464 0.0800 190.1)` | 5.11:1 | Deep snow-drift shadow |
+| Bright Cyan (`14`) | Bright glacier teal | `#1D807B` | `oklch(0.545 0.0866 189.8)` | 3.60:1 | Translucent gas-giant mist |
 | White (`7`) | Ceramic mist | `#C3D2DF` | `oklch(0.856 0.0243 244.2)` | 1.17:1 | Shaded ceramic plating |
 | Bright White (`15`) | Glacial snow | `#EDF3F8` | `oklch(0.961 0.0093 242.8)` | 1.18:1 | Sunlit windblown snow |
 | Orange | Ceramic ochre | `#8C481E` | `oklch(0.478 0.1071 49.2)` | 5.21:1 | Darkened ivory-ochre rim |
-| Brown | Weathered alloy | `#644D38` | `oklch(0.439 0.0449 63.6)` | 5.99:1 | Scuffed ceramic edge |
+| Brown | Weathered alloy | `#674F47` | `oklch(0.450 0.0350 39.2)` | 5.72:1 | Scuffed ceramic edge |
 
 ## What this theme includes
 
 This repository follows Omarchy 4.6 security rules. It keeps Lua and terminal config files out of the root directory so `omarchy-theme-install` finishes with zero warnings.
 
 - `colors.toml`: Complete washed-out steel-blue light palette (`mode = "light"`). Omarchy generates configs for Hyprland borders, Alacritty, Kitty, Ghostty, Foot, Neovim, Helix, VS Code, Obsidian, Qt, GTK, Chromium, and CLI tools from this file.
-- `shell.toml`: Omarchy Shell overrides for the frosted `#C6D6E4` top bar (`0.88` alpha), `#2F5D8A` focus borders, `#587A9C` notification countdowns, `#B3C7DA` launcher selections, tooltips, menus, polkit dialogs, and lock screen.
+- `shell.toml`: Omarchy Shell overrides for the frosted `#C6D6E4` top bar (`0.88` alpha), `#2B5685` focus borders, `#587A9C` notification countdowns, `#B3C7DA` launcher selections, tooltips, menus, polkit dialogs, and lock screen.
 - `btop.theme`: Light steel-blue palette for `btop` CPU, memory, disk, network, and process views.
 - `chromium.theme`: Washed-out steel-blue window frame tint (`198,214,228`) for Chromium.
 - `light.mode`: Empty light-mode marker file for compatibility across Omarchy versions.
 - `backgrounds/01-frost-echo.jpeg`: Full-resolution `2720x1530` artwork preserved without recompression.
 - `backgrounds/intros/01-frost-echo.mp4`: 5-second zoom intro (2560x1440, 60 fps, H.264).
-- `extras/ghostty/frost-echo`: Standalone drop-in Ghostty theme with `#D6E2EC` background, `#1B2A3B` text, `#2F5D8A` cursor, `#B3C7DA` selection, `#9BB3C9` split divider, and all 16 ANSI colors.
+- `extras/ghostty/frost-echo`: Standalone drop-in Ghostty theme with `#D6E2EC` background, `#1B2A3B` text, `#2B5685` cursor, `#B3C7DA` selection, `#9BB3C9` split divider, and all 16 ANSI colors.
 - `extras/fastfetch/`: Custom snowman-robot pixel art (`logo.txt`) and light steel-blue Fastfetch layout (`config.jsonc`), and a compact version of both (`config-compact.jsonc`, `logo-compact.txt`).
 - `preview.png` and `screenshots/`: Live desktop hero, Ghostty coding and ANSI view, tiled Hyprland layout with Omarchy menu, palette card, and looping WebP zoom preview.
 

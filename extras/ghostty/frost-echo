@@ -22,20 +22,20 @@ split-divider-color = #9BB3C9
 
 # Normal colors (0-7: WCAG AA+ >= 5.3:1 contrast on #D6E2EC)
 palette = 0=#243447
-palette = 1=#963742
-palette = 2=#2B6343
-palette = 3=#735219
+palette = 1=#7f2c41
+palette = 2=#336822
+palette = 3=#683d04
 palette = 4=#2B5685
-palette = 5=#624B88
-palette = 6=#16626C
+palette = 5=#674BA8
+palette = 6=#006763
 palette = 7=#C3D2DF
 
 # Bright colors (8-15)
 palette = 8=#425972
-palette = 9=#AD4550
-palette = 10=#397854
-palette = 11=#8A6322
+palette = 9=#9E4157
+palette = 10=#458033
+palette = 11=#84531B
 palette = 12=#3A6CA1
-palette = 13=#765E9E
-palette = 14=#1F7885
+palette = 13=#7E5FC7
+palette = 14=#1D807B
 palette = 15=#EDF3F8
