@@ -2,7 +2,7 @@
 
 # Frost Echo — 寒星雪偶
 
-A washed-out steel-blue light theme for [Omarchy Linux](https://omarchy.org/) 4.6. Includes a standalone [Ghostty](https://ghostty.org/) theme, a custom snowman-robot [Fastfetch](https://github.com/fastfetch-cli/fastfetch) theme, and a zoom intro.
+A washed-out steel-blue light theme for [Omarchy Linux](https://omarchy.org/) 4.6. Includes a standalone [Ghostty](https://ghostty.org/) theme, a custom snowman-robot [Fastfetch](https://github.com/fastfetch-cli/fastfetch) theme, a zoom intro with falling snow, and an animated snow loop.
 
 [![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/frost-echo)
 
@@ -11,7 +11,7 @@ A washed-out steel-blue light theme for [Omarchy Linux](https://omarchy.org/) 4.
 [![Winter Competition](https://img.shields.io/badge/Omarchy%20Marketplace-Winter%20Competition-587A9C?style=flat-square&labelColor=C6D6E4)](#credits-and-license)
 [![Ghostty Extra](https://img.shields.io/badge/Ghostty-Standalone%20Theme-006763?style=flat-square&labelColor=C6D6E4)](#2-standalone-ghostty-theme)
 [![Fastfetch Extra](https://img.shields.io/badge/Fastfetch-Snowman%20Robot%20Theme-458033?style=flat-square&labelColor=C6D6E4)](#4-optional-snowman-robot-fastfetch-theme)
-[![FFmpeg Zoom Effect](https://img.shields.io/badge/Intro-FFmpeg%20Zoom-336822?style=flat-square&labelColor=C6D6E4)](#3-zoom-intro)
+[![Snow Intro and Loop](https://img.shields.io/badge/Wallpaper-Snow%20Intro%20%26%20Loop-336822?style=flat-square&labelColor=C6D6E4)](#snow-intro-and-animated-loop)
 [![MIT License](https://img.shields.io/badge/License-MIT-674BA8?style=flat-square&labelColor=C6D6E4)](LICENSE)
 
 </div>
@@ -32,11 +32,37 @@ With slow fingers, it packs two round balls of snow and sets the smaller one on 
 |---|---|
 | ![Ghostty coding, ANSI check, and btop](screenshots/ghostty-coding.png) | ![Tiled workspace and Omarchy Shell menu](screenshots/workflow-tiled.png) |
 
-### Zoom-in load effect
+### Snow intro and animated loop
 
-The theme includes a 5-second, 60 fps zoom intro. It starts slightly closer and eases out to the full wallpaper. The last frame matches the wallpaper. Omarchy plays it at login and when you select the theme.
+At login and when you select the theme, Omarchy plays a 5-second, 60 fps zoom intro. It starts slightly closer and eases out to the full wallpaper while snow begins to fall.
 
-![Zoom-in load effect preview](screenshots/zoom-preview.webp)
+Then `backgrounds/loops/01-frost-echo.mp4` plays without end (8 seconds). Snow falls behind and in front of the robot, the wind blows thin veils of snow over the plain, and a faint light moves along the rings of the planet. The loop starts with the same snowflakes in the same places as the end of the intro. You can [turn the animated wallpaper off or on](#disable-or-enable-the-animated-wallpaper) with one command.
+
+A script calculates all movement from the original wallpaper, without AI video.
+
+| Snow intro (plays once) | Animated loop (plays continuously) |
+|---|---|
+| ![Frost Echo snow intro preview](screenshots/intro-preview.webp) | ![Frost Echo animated snow loop preview](screenshots/loop-preview.webp) |
+
+#### Disable or enable the animated wallpaper
+
+Copy one of these commands into a terminal. You do not need to download anything first.
+
+**Off** (show the still wallpaper):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/hexawulf/omarchy-theme-extras/main/loop.sh | bash -s off
+```
+
+**On** (play the animated wallpaper again):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/hexawulf/omarchy-theme-extras/main/loop.sh | bash -s on
+```
+
+The switch works for every Omarchy theme with an animated wallpaper. It stays set after a restart, a theme change, or a theme update. The intro still plays once.
+
+**Power use:** The animated wallpaper plays all the time, like the ones in the stock Omarchy themes. It stops behind a fullscreen window. On a GeForce RTX 2080 Ti desktop, the card drew about 90 W with a loop and about 50 W with the still wallpaper. Other graphics cards can differ. The [Omarchy manual](https://github.com/omacom/omarchy/blob/HEAD/manual/40-backgrounds.md) says that laptops on battery show the still wallpaper.
 
 ### Palette overview
 
@@ -97,10 +123,11 @@ This repository follows Omarchy 4.6 security rules. It keeps Lua and terminal co
 - `chromium.theme`: Washed-out steel-blue window frame tint (`198,214,228`) for Chromium.
 - `light.mode`: Empty light-mode marker file for compatibility across Omarchy versions.
 - `backgrounds/01-frost-echo.jpeg`: Full-resolution `2720x1530` artwork preserved without recompression.
-- `backgrounds/intros/01-frost-echo.mp4`: 5-second zoom intro (2560x1440, 60 fps, H.264).
+- `backgrounds/intros/01-frost-echo.mp4`: 5-second zoom intro with falling snow (2720x1530, 60 fps, H.264, bt709, no audio, 5.1 MB).
+- `backgrounds/loops/01-frost-echo.mp4`: 8-second animated snow loop (2720x1530, 24 fps, H.264, bt709, no audio, 3.3 MB).
 - `extras/ghostty/frost-echo`: Standalone drop-in Ghostty theme with `#D6E2EC` background, `#1B2A3B` text, `#2B5685` cursor, `#B3C7DA` selection, `#9BB3C9` split divider, and all 16 ANSI colors.
 - `extras/fastfetch/`: Custom snowman-robot pixel art (`logo.txt`) and light steel-blue Fastfetch layout (`config.jsonc`), and a compact version of both (`config-compact.jsonc`, `logo-compact.txt`).
-- `preview.png` and `screenshots/`: Live desktop hero, Ghostty coding and ANSI view, tiled Hyprland layout with Omarchy menu, palette card, and looping WebP zoom preview.
+- `preview.png` and `screenshots/`: Live desktop hero, Ghostty coding and ANSI view, tiled Hyprland layout with Omarchy menu, palette card, and WebP previews of the intro and the loop.
 
 ## Installation
 
@@ -143,11 +170,11 @@ theme = frost-echo
 
 3. Reload open Ghostty windows with `Ctrl + Shift + ,` or `omarchy-restart-terminal`.
 
-### 3. Zoom intro
+### 3. Intro
 
 You do not need to install anything. Omarchy plays `backgrounds/intros/01-frost-echo.mp4` at login and when you select the theme.
 
-The video is 2560x1440. To make another size, use `render-intro.sh` from [omarchy-theme-extras](https://github.com/hexawulf/omarchy-theme-extras). It needs `ffmpeg`. This example replaces the video with a 4K version:
+If you prefer a plain zoom without snow, or another size, use `render-intro.sh` from [omarchy-theme-extras](https://github.com/hexawulf/omarchy-theme-extras). It needs `ffmpeg`. This example replaces the snow intro in your installed theme with a plain 4K zoom:
 
 ```bash
 git clone https://github.com/hexawulf/omarchy-theme-extras.git
